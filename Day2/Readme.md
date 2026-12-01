@@ -1,7 +1,7 @@
 ### [DAY 2] Prompts, Memory, and Building an Agent
 
 - **Notebook:** [`agentic_AI_day_2.ipynb`](https://github.com/SathiVivekReddy123/Agentic-AI/blob/main/agentic_AI_day_2.ipynb)
-- **Domain:** FoodMate Restaurant (Menu Ordering Chatbot)
+- **Domain:** Spice Hub Reastaurant (Menu Ordering Chatbot)
 - **Concepts & Implementation:**
   - **4-Pillar System Prompt:** Calibrating Role (`FoodMate`, a friendly restaurant ordering assistant), Facts (JSON menu with item prices in ₹), Rules (never invent menu items/prices, require confirmation before placing orders, show the complete bill, fallback `"I'll check with the restaurant."`), and Format (friendly English under 80 words).
   - **Python Foundations for Agents:** Menu dictionary (`MENU`), stateful `cart`, type hints, docstrings, and `@log_call` execution logging decorator (`get_price`, `add_to_cart`, `remove_from_cart`, `update_quantity`, `view_cart`, `calculate_bill`).
