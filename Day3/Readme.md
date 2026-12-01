@@ -2,7 +2,7 @@
 
 - **Notebook:** [`Day3/agentic_AI_day3.ipynb`](https://github.com/SathiVivekReddy123/Agentic-AI/blob/main/Day3/agentic_AI_day3.ipynb)
 - **Test Dataset:** [`Day3/test.csv`](https://github.com/SathiVivekReddy123/Agentic-AI/blob/main/Day3/test.csv)
-- **Domain:** Spice Garden Restaurant (Menu Q&A & Order Assistant)
+- **Domain:** Spice Hub Reastaurant (Menu Q&A & Order Assistant)
 - **Concepts & Implementation:**
   - **Groq LLM via LangChain:** Configuring `ChatGroq` (`openai/gpt-oss-120b`, `temperature=0.3`) with runtime `getpass` API key setup.
   - **Prompt Engineering & Template Escaping:** Applying the 4-pillar system prompt (Role, Facts with JSON `MENU` in ₹, opening hours `11 AM to 10 PM` all days, delivery rules with ₹200 minimum and ₹30 charge; Rules; Format under 50 words in English or Telugu) and escaping curly braces (`{{` / `}}`) for `ChatPromptTemplate`.
