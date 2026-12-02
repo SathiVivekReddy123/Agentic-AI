@@ -1,0 +1,515 @@
+2026-12-02 10:52:13,127 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-02 10:52:44,908 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-02 10:53:49,983 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:50,006 supervisor -> sales (Customer asked a question about delivery)
+2026-12-02 10:53:50,807 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:51,323 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:51,325 sales: order=None
+2026-12-02 10:53:51,334 supervisor -> FINISH (customer answered)
+2026-12-02 10:53:52,050 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:52,053 supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:53:52,807 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:53,001 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:53,676 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:54,494 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:54,497 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 10:53:55,317 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:55,320 supervisor -> operations (Order is complete and operations hasn't acted yet)
+2026-12-02 10:53:55,330 owner_approval: approved=True
+2026-12-02 10:53:55,335 operations: saved and invoiced Rs 480
+2026-12-02 10:53:55,337 supervisor -> FINISH (order handled)
+2026-12-02 10:53:55,918 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:55,929 supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:53:56,475 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:57,073 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:57,766 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:58,531 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:58,533 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 10:53:59,107 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:53:59,110 supervisor -> operations (Order is complete and operations not yet done)
+2026-12-02 10:53:59,120 owner_approval: approved=False
+2026-12-02 10:53:59,123 decline: owner said no
+2026-12-02 10:53:59,124 supervisor -> FINISH (order handled)
+2026-12-02 10:53:59,216 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:53:59,216 Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:54:02,811 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:02,813 supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:54:02,998 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:54:02,998 Retrying request to /openai/v1/chat/completions in 4.000000 seconds
+2026-12-02 10:54:07,824 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:07,931 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:54:07,937 Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-12-02 10:54:13,746 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:13,864 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:54:13,865 Retrying request to /openai/v1/chat/completions in 4.000000 seconds
+2026-12-02 10:54:17,939 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:54:17,940 Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:54:20,743 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:20,747 sales: order=None
+2026-12-02 10:54:20,749 supervisor -> FINISH (customer answered)
+2026-12-02 10:54:20,864 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:54:20,865 Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:54:23,580 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:23,584 supervisor -> marketing (Owner requests promotional post)
+2026-12-02 10:54:24,336 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:54:24,338 marketing: draft post written
+2026-12-02 10:54:24,341 supervisor -> FINISH (post drafted)
+2026-12-02 10:56:04,239 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:04,256 supervisor -> sales (Customer question about delivery)
+2026-12-02 10:56:04,865 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:06,330 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:07,106 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 10:56:07,107 sales: order check rejected or failed (Error code: 400 - {'error': {'message': 'Tool choice is required, but model did not call a tool', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\n{\n  "complete": false,\n  "order": null\n}\n```'}})
+2026-12-02 10:56:07,108 sales: order=None
+2026-12-02 10:56:07,108 supervisor -> FINISH (customer answered)
+2026-12-02 10:56:07,719 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:07,721 supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:56:08,339 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:08,894 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:09,576 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:10,196 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:10,199 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 10:56:10,763 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:10,767 supervisor -> operations (Order exists and operations not yet done)
+2026-12-02 10:56:10,774 owner_approval: approved=True
+2026-12-02 10:56:10,804 operations: saved and invoiced Rs 480
+2026-12-02 10:56:10,805 supervisor -> FINISH (order handled)
+2026-12-02 10:56:11,633 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:11,636 supervisor -> sales (Customer placing an order)
+2026-12-02 10:56:12,344 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:12,946 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:13,656 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:13,658 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 10:56:14,597 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:14,601 supervisor -> operations (Complete order exists and operations not done)
+2026-12-02 10:56:14,607 owner_approval: approved=False
+2026-12-02 10:56:14,610 decline: owner said no
+2026-12-02 10:56:14,612 supervisor -> FINISH (order handled)
+2026-12-02 10:56:15,399 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:15,402 supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:56:16,117 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:16,944 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:17,759 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:17,761 sales: order=None
+2026-12-02 10:56:17,762 supervisor -> FINISH (customer answered)
+2026-12-02 10:56:18,361 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:18,369 supervisor -> marketing (Owner requests promotional post)
+2026-12-02 10:56:18,618 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:56:18,619 Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 10:56:20,411 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:20,412 marketing: draft post written
+2026-12-02 10:56:20,413 supervisor -> FINISH (post drafted)
+2026-12-02 10:56:22,195 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:56:22,196 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:56:24,744 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:24,759 [BREAK-IT] broken_supervisor -> sales (Customer placing an order)
+2026-12-02 10:56:24,999 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:56:25,000 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:56:28,665 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:29,329 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:29,429 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:56:29,430 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2026-12-02 10:56:36,291 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:36,295 [BREAK-IT] sales: order={'name': 'Ravi', 'items': ['chicken biryani'], 'quantities': [2], 'order_type': 'takeaway', 'date': None, 'total': 360}
+2026-12-02 10:56:37,121 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:37,124 [BREAK-IT] broken_supervisor -> operations (Order exists and needs processing.)
+2026-12-02 10:56:37,135 [BREAK-IT] owner_approval: approved=True
+2026-12-02 10:56:37,139 [BREAK-IT] operations: saved and invoiced Rs 360
+2026-12-02 10:56:38,027 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:56:38,029 [BREAK-IT] broken_supervisor -> FINISH (Order processed and approved; no further action needed.)
+2026-12-02 10:58:03,196 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:03,235 [BREAK-IT] broken_supervisor -> sales (Customer wants to place an order)
+2026-12-02 10:58:03,924 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:04,539 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:05,256 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:06,278 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:06,286 [BREAK-IT] sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 10:58:06,914 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:06,922 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet handled)
+2026-12-02 10:58:06,955 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:06,958 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:07,710 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:07,715 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet done)
+2026-12-02 10:58:07,727 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:07,732 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:08,225 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:08,229 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet handled)
+2026-12-02 10:58:08,238 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:08,243 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:08,967 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:08,977 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 10:58:08,998 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:09,012 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:09,868 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:09,879 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 10:58:09,898 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:09,902 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:10,486 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:10,500 [BREAK-IT] broken_supervisor -> sales (Customer placed an order and sales not yet done)
+2026-12-02 10:58:11,195 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:11,924 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:12,433 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:12,449 [BREAK-IT] sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 10:58:13,090 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:13,092 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet handled)
+2026-12-02 10:58:13,100 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:13,104 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:13,857 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:13,860 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 10:58:13,871 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:13,876 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:14,495 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:14,501 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet handled)
+2026-12-02 10:58:14,533 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:14,537 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:15,492 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:15,496 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet done)
+2026-12-02 10:58:15,504 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:15,508 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:16,045 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:16,049 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet handled.)
+2026-12-02 10:58:16,056 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:16,060 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:16,613 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:16,615 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet handled)
+2026-12-02 10:58:16,627 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:16,631 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:17,147 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:17,151 [BREAK-IT] broken_supervisor -> operations (Complete order present and operations not yet done)
+2026-12-02 10:58:17,162 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:17,166 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:17,638 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:17,641 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet handled)
+2026-12-02 10:58:17,650 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:17,653 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:18,410 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:18,417 [BREAK-IT] broken_supervisor -> operations (Order complete and operations not yet handled)
+2026-12-02 10:58:18,436 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:18,447 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:18,526 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:18,528 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:58:21,129 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:21,133 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet handled)
+2026-12-02 10:58:21,153 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:21,163 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:21,229 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:21,231 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:58:24,914 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:24,917 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet done)
+2026-12-02 10:58:24,935 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:24,946 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:25,017 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:25,018 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:58:27,095 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:27,095 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 10:58:28,715 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:28,728 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet handled)
+2026-12-02 10:58:28,742 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:28,745 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:28,811 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:28,812 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:58:32,491 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:32,495 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done.)
+2026-12-02 10:58:32,519 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:32,523 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:32,596 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:32,598 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 10:58:34,338 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:34,342 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet handled)
+2026-12-02 10:58:34,355 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:34,359 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:34,448 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:34,449 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 4.000000 seconds
+2026-12-02 10:58:38,847 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:38,851 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet handled)
+2026-12-02 10:58:38,868 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:38,874 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:38,952 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:38,954 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:58:42,633 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:42,638 [BREAK-IT] broken_supervisor -> operations (Complete order received and operations not yet handled)
+2026-12-02 10:58:42,648 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:42,651 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:42,730 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:42,731 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:58:45,348 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:45,361 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 10:58:45,379 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:45,386 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:45,473 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:45,475 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:58:47,989 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:47,994 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet handled)
+2026-12-02 10:58:48,003 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:58:48,006 [BREAK-IT] decline: owner said no
+2026-12-02 10:58:48,075 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:48,077 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 4.000000 seconds
+2026-12-02 10:58:52,599 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:52,602 [BREAK-IT] broken_supervisor -> sales (Customer placed an order and sales not yet done)
+2026-12-02 10:58:52,700 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:52,701 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:58:55,275 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:55,341 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:55,341 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 10:58:56,754 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:58:56,831 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:58:56,831 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-12-02 10:59:02,597 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:02,669 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:02,670 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 10:59:04,136 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:04,141 [BREAK-IT] sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 10:59:04,204 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:04,205 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 4.000000 seconds
+2026-12-02 10:59:08,517 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:08,522 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet done)
+2026-12-02 10:59:08,532 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:59:08,535 [BREAK-IT] decline: owner said no
+2026-12-02 10:59:08,601 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:08,602 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 10:59:12,275 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:12,278 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet handled)
+2026-12-02 10:59:12,283 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:59:12,289 [BREAK-IT] decline: owner said no
+2026-12-02 10:59:12,351 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:12,352 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:59:14,788 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:14,790 [BREAK-IT] broken_supervisor -> operations (Customer placed a complete order and operations has not yet handled it.)
+2026-12-02 10:59:14,798 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:59:14,800 [BREAK-IT] decline: owner said no
+2026-12-02 10:59:15,111 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:15,112 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 10:59:17,832 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:59:17,834 [BREAK-IT] broken_supervisor -> operations (Order is complete and operations not yet handled)
+2026-12-02 10:59:17,847 [BREAK-IT] owner_approval: approved=False
+2026-12-02 10:59:17,850 [BREAK-IT] decline: owner said no
+2026-12-02 10:59:17,978 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 10:59:17,979 [BREAK-IT] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 11:06:10,030 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:10,048 [BREAK-IT] broken_supervisor -> sales (Customer placed an order)
+2026-12-02 11:06:10,856 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:11,471 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:12,228 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:12,231 [BREAK-IT] sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 11:06:12,694 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:12,697 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 11:06:12,716 [BREAK-IT] owner_approval: approved=False
+2026-12-02 11:06:12,719 [BREAK-IT] decline: owner said no
+2026-12-02 11:06:13,301 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:13,304 [BREAK-IT] broken_supervisor -> operations (Order exists and operations not yet handled)
+2026-12-02 11:06:13,813 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:13,817 [BREAK-IT] broken_supervisor -> sales (Customer wants to order)
+2026-12-02 11:06:14,459 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:15,046 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:15,655 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:15,659 [BREAK-IT] sales: order={'name': 'Ravi', 'items': ['chicken biryani'], 'quantities': [2], 'order_type': 'takeaway', 'date': None, 'total': 360}
+2026-12-02 11:06:16,378 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:16,382 [BREAK-IT] broken_supervisor -> operations (Complete order exists and operations not yet done)
+2026-12-02 11:06:16,388 [BREAK-IT] owner_approval: approved=True
+2026-12-02 11:06:16,392 [BREAK-IT] operations: saved and invoiced Rs 360
+2026-12-02 11:06:17,140 [BREAK-IT] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:06:17,147 [BREAK-IT] broken_supervisor -> FINISH (All required workers have already processed the request.)
+2026-12-02 11:07:00,208 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:00,223 supervisor -> sales (Customer asks a question about delivery)
+2026-12-02 11:07:00,818 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:01,434 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:01,437 sales: order=None
+2026-12-02 11:07:01,439 supervisor -> FINISH (customer answered)
+2026-12-02 11:07:01,947 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:01,950 supervisor -> sales (Customer wants to place an order)
+2026-12-02 11:07:02,555 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:03,168 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:03,812 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:04,306 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:04,308 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 11:07:05,005 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:05,008 supervisor -> operations (Order ready for operations)
+2026-12-02 11:07:05,022 owner_approval: approved=True
+2026-12-02 11:07:05,026 operations: saved and invoiced Rs 480
+2026-12-02 11:07:05,027 supervisor -> FINISH (order handled)
+2026-12-02 11:07:05,622 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:05,625 supervisor -> sales (Customer placed an order)
+2026-12-02 11:07:06,045 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:06,496 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:07,164 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:07,790 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:07,793 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 11:07:08,092 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:08,095 supervisor -> operations (Order exists and operations not yet done)
+2026-12-02 11:07:08,123 owner_approval: approved=False
+2026-12-02 11:07:08,125 decline: owner said no
+2026-12-02 11:07:08,127 supervisor -> FINISH (order handled)
+2026-12-02 11:07:08,699 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:08,702 supervisor -> sales (Customer wants to order)
+2026-12-02 11:07:09,381 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:10,005 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:10,778 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:10,782 sales: order=None
+2026-12-02 11:07:10,783 supervisor -> FINISH (customer answered)
+2026-12-02 11:07:11,153 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:11,156 supervisor -> marketing (Owner requests promotional post)
+2026-12-02 11:07:11,961 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:07:11,963 marketing: draft post written
+2026-12-02 11:07:11,965 supervisor -> FINISH (post drafted)
+2026-12-02 11:13:04,670 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:04,693 supervisor -> sales (Customer asking about delivery)
+2026-12-02 11:13:05,185 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:06,479 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:07,126 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 11:13:07,127 sales: order=None
+2026-12-02 11:13:07,128 supervisor -> FINISH (customer answered)
+2026-12-02 11:13:07,675 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:07,678 supervisor -> sales (Customer placing an order)
+2026-12-02 11:13:08,187 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:08,672 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:09,282 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:09,890 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:09,892 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 11:13:10,511 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:10,515 supervisor -> operations (Order exists and pending processing)
+2026-12-02 11:13:10,525 owner_approval: approved=True
+2026-12-02 11:13:10,528 operations: saved and invoiced Rs 480
+2026-12-02 11:13:10,529 supervisor -> FINISH (order handled)
+2026-12-02 11:13:11,138 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:11,140 supervisor -> sales (Customer wants to place an order)
+2026-12-02 11:13:11,613 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:12,133 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:12,569 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:13,275 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:13,278 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 11:13:13,997 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:14,000 supervisor -> operations (Order exists and needs processing)
+2026-12-02 11:13:14,006 owner_approval: approved=False
+2026-12-02 11:13:14,010 decline: owner said no
+2026-12-02 11:13:14,011 supervisor -> FINISH (order handled)
+2026-12-02 11:13:14,527 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:14,529 supervisor -> marketing (Owner requests marketing content)
+2026-12-02 11:13:15,310 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:15,312 marketing: draft post written
+2026-12-02 11:13:15,313 supervisor -> FINISH (post drafted)
+2026-12-02 11:13:15,854 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:15,856 supervisor -> sales (Customer asking price)
+2026-12-02 11:13:16,385 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:16,865 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:13:16,947 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:13:16,948 Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 11:13:18,483 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 11:13:18,484 sales: order=None
+2026-12-02 11:14:29,467 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:29,482 supervisor -> sales (Customer asking about delivery)
+2026-12-02 11:14:30,053 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:31,486 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:32,124 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 11:14:32,128 sales: order=None
+2026-12-02 11:14:32,130 supervisor -> FINISH (customer answered)
+2026-12-02 11:14:32,830 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:32,833 supervisor -> sales (Customer placing an order)
+2026-12-02 11:14:33,442 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:34,063 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:34,880 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:35,384 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:35,388 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 11:14:36,127 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:36,130 supervisor -> operations (Order exists and not processed yet)
+2026-12-02 11:14:36,178 owner_approval: approved=True
+2026-12-02 11:14:36,182 operations: saved and invoiced Rs 480
+2026-12-02 11:14:36,198 supervisor -> FINISH (order handled)
+2026-12-02 11:14:36,894 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:36,899 supervisor -> sales (Customer wants to place an order)
+2026-12-02 11:14:37,500 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:38,214 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:38,675 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:39,169 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:39,172 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 11:14:39,792 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:39,794 supervisor -> sales (User is placing an order)
+2026-12-02 11:14:40,513 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:41,128 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:41,643 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:42,264 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:42,267 sales: order={'name': 'Priya', 'items': ['paneer butter masala', 'butter naan'], 'quantities': [1, 2], 'order_type': 'dine-in', 'date': None, 'total': 260}
+2026-12-02 11:14:42,959 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:42,963 supervisor -> operations (Order exists and hasn't been processed yet)
+2026-12-02 11:14:42,970 owner_approval: approved=False
+2026-12-02 11:14:42,974 decline: owner said no
+2026-12-02 11:14:42,999 supervisor -> FINISH (order handled)
+2026-12-02 11:14:43,634 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:43,638 supervisor -> marketing (Owner requests marketing content)
+2026-12-02 11:14:44,389 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:44,392 marketing: draft post written
+2026-12-02 11:14:44,394 supervisor -> FINISH (post drafted)
+2026-12-02 11:14:44,506 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:14:44,507 Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 11:14:48,075 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:48,078 supervisor -> sales (Customer asking price)
+2026-12-02 11:14:48,150 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:14:48,152 Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-02 11:14:51,461 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:51,565 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:14:51,566 Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 11:14:52,643 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:14:52,644 Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-02 11:14:54,544 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:14:54,644 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 11:14:54,645 Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-02 11:14:57,400 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 11:14:57,404 sales: order=None
+2026-12-02 11:15:24,648 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:24,660 supervisor -> sales (Customer asking about delivery)
+2026-12-02 11:15:25,020 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:26,082 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:26,609 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 11:15:26,611 sales: order=None
+2026-12-02 11:15:26,614 supervisor -> FINISH (customer answered)
+2026-12-02 11:15:42,970 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:42,973 supervisor -> sales (Customer placing an order)
+2026-12-02 11:15:43,744 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:44,506 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:45,060 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:45,751 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:45,755 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'butter naan'], 'quantities': [2, 3], 'order_type': 'takeaway', 'date': None, 'total': 480}
+2026-12-02 11:15:46,469 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:15:46,473 supervisor -> operations (Order exists and needs processing)
+2026-12-02 11:15:48,391 owner_approval: approved=True
+2026-12-02 11:15:48,394 operations: saved and invoiced Rs 480
+2026-12-02 11:15:48,395 supervisor -> FINISH (order handled)
+2026-12-02 11:16:00,684 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:16:00,687 supervisor -> marketing (Owner requests marketing content)
+2026-12-02 11:16:01,415 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:16:01,443 marketing: draft post written
+2026-12-02 11:16:01,449 supervisor -> FINISH (post drafted)
+2026-12-02 11:16:53,332 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:16:53,368 supervisor -> sales (Customer placing an order)
+2026-12-02 11:16:54,037 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:16:54,761 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:16:54,765 sales: order=None
+2026-12-02 11:16:54,766 supervisor -> FINISH (customer answered)
+2026-12-02 11:17:09,296 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:09,301 supervisor -> FINISH (No pending tasks; request completed.)
+2026-12-02 11:17:09,303 error
+Traceback (most recent call last):
+  File "D:\agentic ai\Day8\app.py", line 49, in run
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 11:17:25,161 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:25,166 supervisor -> sales (Customer placing an order)
+2026-12-02 11:17:25,696 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:26,277 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:26,738 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:27,320 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:27,938 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:27,941 sales: order={'name': 'Karthik', 'items': ['paneer butter masala', 'butter naan', 'veg biryani'], 'quantities': [1, 4, 1], 'order_type': 'takeaway', 'date': 'tomorrow', 'total': 480}
+2026-12-02 11:17:28,458 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:28,461 supervisor -> operations (Process the new order)
+2026-12-02 11:17:30,598 owner_approval: approved=True
+2026-12-02 11:17:30,600 operations: saved and invoiced Rs 480
+2026-12-02 11:17:30,602 supervisor -> FINISH (order handled)
+2026-12-02 11:17:34,824 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:17:34,827 supervisor -> FINISH (No pending tasks)
+2026-12-02 11:17:34,828 error
+Traceback (most recent call last):
+  File "D:\agentic ai\Day8\app.py", line 49, in run
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
